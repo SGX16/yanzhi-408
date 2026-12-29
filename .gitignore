@@ -1,0 +1,10 @@
+.venv/
+*.log
+__pycache__/
+*.sqlite*
+models/
+*.tmp
+.test-artifacts/
+
+408*.csv
+.ruff_cache/
